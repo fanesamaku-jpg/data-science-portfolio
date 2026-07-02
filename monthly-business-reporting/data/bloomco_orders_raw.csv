@@ -1,0 +1,549 @@
+order_id,order_date,customer_email,product,quantity,unit_price_zar,discount_pct,gross_revenue_zar,estimated_margin_zar,refunded
+#BC10360,2026-05-06,cust_0006@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10379,2026-05-26,cust_0148@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10414,2026-05-14,cust_0084@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10305,2026-05-30,cust_0048@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10201,2026-05-13,cust_0156@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10307,2026-05-05,cust_0153@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10222,2026-05-15,cust_0102@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10495,2026-05-05,cust_0034@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10224,2026-05-16,cust_0134@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10149,2026-05-25,cust_0099@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10155,2026-05-10,cust_0041@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10363,2026-05-17,cust_0030@gmail.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10283,2026-05-26,CUST_0111@OUTLOOK.COM,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10111,2026-05-07,cust_0156@outlook.com,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10452,2026-05-20,cust_0089@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10395,2026-05-11,cust_0120@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10499,2026-05-08,cust_0027@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10198,2026-05-09,cust_0147@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10189,2026-05-02,cust_0018@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10040,2026-05-08,cust_0092@outlook.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10490,2026-05-09,cust_0156@outlook.com,Minimalist Wall Clock,1,590,0.15,501.5,210.63,False
+#BC10288,2026-05-26,cust_0134@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10351,2026-05-03,cust_0159@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10053,2026-05-01,cust_0093@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10234,2026-05-07,cust_0030@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10460,2026-05-07,cust_0078@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10459,2026-05-15,cust_0103@webmail.co.za,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10271,2026-05-03,cust_0099@webmail.co.za,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10506,2026-05-08,cust_0062@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10515,2026-05-30,cust_0049@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10327,22-05-2026,cust_0156@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10107,2026-05-21,cust_0084@outlook.com,Bamboo Cutting Board Set,1,295,0.2,236.0,136.88,False
+#BC10312,2026-05-29,cust_0031@webmail.co.za,Minimalist Wall Clock,3,590,0.15,1504.5,631.89,False
+#BC10536,2026-05-08,cust_0073@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10066,2026-05-14,cust_0093@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10056,2026-05-26,cust_0127@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10485,2026-05-13,cust_0039@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10051,2026-05-14,cust_0050@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10258,2026-05-22,cust_0148@outlook.com,Minimalist Wall Clock,2,590,0.0,1180.0,495.6,False
+#BC10306,2026-05-11,cust_0030@gmail.com,Linen Table Runner,1,620,0.0,0.0,0.0,True
+#BC10230,2026-05-04,cust_0073@gmail.com,Scented Soy Candle 200ml,1,480,0.2,384.0,211.2,False
+#BC10385,2026-05-26,cust_0060@gmail.com,Bamboo Cutting Board Set,1,295,0.15,250.75,145.44,False
+#BC10052,2026-05-30,cust_0116@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10132,2026-05-21,cust_0004@webmail.co.za,Ceramic Pour-Over Set,2,950,0.1,1710.0,684.0,False
+#BC10371,2026-05-28,cust_0049@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10421,2026-05-28,cust_0062@gmail.com,Minimalist Wall Clock,3,590,0.1,1593.0,669.06,False
+#BC10396,2026-05-03,cust_0153@webmail.co.za,Bamboo Cutting Board Set,1,295,0.2,236.0,136.88,False
+#BC10199,2026-05-18,cust_0030@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10465,2026-05-16,cust_0027@webmail.co.za,Woven Storage Basket,1,340,0.1,306.0,159.12,False
+#BC10426,19-05-2026,cust_0027@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10007,2026-05-06,cust_0090@outlook.com,Bamboo Cutting Board Set,1,295,0.2,236.0,136.88,False
+#BC10368,08-05-2026,cust_0119@outlook.com,Hand-poured Diffuser,1,410,0.2,328.0,164.0,False
+#BC10123,2026-05-26,cust_0036@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10319,2026-05-19,cust_0088@gmail.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10497,2026-05-01,cust_0138@outlook.com,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10219,2026-05-04,cust_0042@webmail.co.za,Bamboo Cutting Board Set,1,295,0.1,265.5,153.99,False
+#BC10390,2026-05-20,cust_0120@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10248,2026-05-23,cust_0042@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10228,2026-05-02,cust_0102@outlook.com,Ceramic Pour-Over Set,2,950,0.0,0.0,0.0,True
+#BC10523,2026-05-20,cust_0089@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10099,2026-05-13,cust_0078@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10292,2026-05-08,cust_0010@webmail.co.za,Scented Soy Candle 200ml,1,480,0.2,384.0,211.2,False
+#BC10223,2026-05-09,cust_0123@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10298,2026-05-14,cust_0074@gmail.com,Woven Storage Basket,1,340,0.1,306.0,159.12,False
+#BC10447,2026-05-16,cust_0027@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,0.0,0.0,True
+#BC10409,15-05-2026,cust_0104@outlook.com,Woven Storage Basket,2,340,0.1,612.0,318.24,False
+#BC10359,2026-05-04,cust_0074@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10334,2026-05-29,cust_0041@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10084,2026-05-01,cust_0156@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10261,2026-05-29,cust_0005@gmail.com,Woven Storage Basket,3,340,0.0,1020.0,530.4,False
+#BC10050,2026-05-05,cust_0010@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10476,2026-05-01,cust_0153@webmail.co.za,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10277,2026-05-23,cust_0031@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10134,26-05-2026,cust_0134@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10477,29-05-2026,cust_0156@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10317,2026-05-05,cust_0060@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10203,2026-05-15,cust_0030@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10156,2026-05-29,cust_0153@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10508,2026-05-30,cust_0030@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10344,2026-05-13,cust_0138@outlook.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10282,2026-05-03,cust_0107@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10405,2026-05-30,cust_0159@outlook.com,Hand-poured Diffuser,1,410,0.2,328.0,164.0,False
+#BC10275,2026-05-10,cust_0147@outlook.com,Linen Table Runner,1,620,0.1,558.0,267.84,False
+#BC10486,2026-05-10,cust_0127@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10293,2026-05-23,cust_0031@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10416,2026-05-25,cust_0128@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10450,2026-05-16,cust_0088@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10071,2026-05-12,cust_0111@outlook.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10273,2026-05-06,cust_0030@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10436,2026-05-01,cust_0108@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10415,21-05-2026,cust_0134@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10065,2026-05-30,cust_0148@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10197,2026-05-20,cust_0027@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10176,2026-05-06,cust_0134@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10480,2026-05-14,cust_0103@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10394,2026-05-26,cust_0042@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10458,2026-05-18,cust_0050@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10382,2026-05-02,cust_0138@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10434,2026-05-21,cust_0062@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10145,2026-05-02,cust_0093@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10355,2026-05-09,cust_0172@outlook.com,Minimalist Wall Clock,1,590,0.2,472.0,198.24,False
+#BC10208,2026-05-29,cust_0031@webmail.co.za,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10075,2026-05-29,cust_0153@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10170,2026-05-21,cust_0162@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10140,2026-05-13,cust_0106@outlook.com,Minimalist Wall Clock,2,590,0.0,1180.0,495.6,False
+#BC10244,2026-05-06,cust_0093@gmail.com,Ceramic Pour-Over Set,1,950,0.2,760.0,304.0,False
+#BC10527,2026-05-23,cust_0062@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10481,2026-05-17,cust_0108@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10090,2026-05-07,cust_0073@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10034,2026-05-05,cust_0062@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10402,2026-05-15,cust_0031@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10045,2026-05-19,cust_0032@webmail.co.za,Scented Soy Candle 200ml,1,480,0.15,408.0,224.4,False
+#BC10369,25-05-2026,cust_0097@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10309,15-05-2026,cust_0031@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10483,24-05-2026,cust_0057@webmail.co.za,Ceramic Pour-Over Set,1,950,0.15,807.5,323.0,False
+#BC10354,2026-05-16,cust_0127@webmail.co.za,Bamboo Cutting Board Set,1,295,0.1,265.5,153.99,False
+#BC10116,2026-05-22,cust_0016@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10532,2026-05-30,cust_0088@gmail.com,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10463,2026-05-19,cust_0030@gmail.com,Hand-poured Diffuser,1,410,0.0,0.0,0.0,True
+#BC10236,2026-05-03,cust_0112@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10028,2026-05-13,cust_0030@gmail.com,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10179,2026-05-11,cust_0092@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10456,2026-05-12,cust_0008@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10043,2026-05-26,cust_0057@webmail.co.za,Minimalist Wall Clock,1,590,0.1,531.0,223.02,False
+#BC10151,2026-05-06,cust_0053@gmail.com,Minimalist Wall Clock,2,590,0.0,1180.0,495.6,False
+#BC10163,18-05-2026,cust_0073@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10242,2026-05-29,cust_0041@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10504,2026-05-03,cust_0099@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10302,2026-05-02,cust_0120@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10310,25-05-2026,cust_0052@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10526,2026-05-20,CUST_0153@WEBMAIL.CO.ZA,Scented Soy Candle 200ml,3,480,0.2,1152.0,633.6,False
+#BC10049,2026-05-20,cust_0030@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10247,2026-05-21,cust_0060@gmail.com,Hand-poured Diffuser,1,410,0.15,348.5,174.25,False
+#BC10500,2026-05-05,cust_0041@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10318,03-05-2026,CUST_0045@OUTLOOK.COM,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10464,2026-05-19,cust_0008@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10033,2026-05-06,cust_0093@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10469,2026-05-14,cust_0093@gmail.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10428,2026-05-25,cust_0093@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10098,2026-05-05,cust_0099@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10534,2026-05-06,cust_0119@outlook.com,Bamboo Cutting Board Set,2,295,0.0,590.0,342.2,False
+#BC10512,2026-05-28,cust_0027@webmail.co.za,Cotton Throw Blanket,1,780,0.15,663.0,298.35,False
+#BC10186,2026-05-23,cust_0084@outlook.com,Bamboo Cutting Board Set,1,295,0.1,265.5,153.99,False
+#BC10047,05-05-2026,cust_0030@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10417,2026-05-30,cust_0031@webmail.co.za,Hand-poured Diffuser,1,410,0.2,328.0,164.0,False
+#BC10403,2026-05-27,cust_0148@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10021,2026-05-22,cust_0147@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10533,2026-05-18,cust_0057@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10139,2026-05-10,cust_0153@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10401,2026-05-23,cust_0165@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10370,10-05-2026,cust_0084@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10127,2026-05-10,cust_0027@webmail.co.za,Minimalist Wall Clock,1,590,0.15,0.0,0.0,True
+#BC10498,2026-05-12,cust_0158@webmail.co.za,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10218,24-05-2026,cust_0120@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10131,2026-05-29,cust_0053@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10162,2026-05-06,cust_0138@outlook.com,Scented Soy Candle 200ml,1,480,0.15,408.0,224.4,False
+#BC10358,2026-05-22,cust_0030@gmail.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10328,2026-05-08,cust_0156@outlook.com,Minimalist Wall Clock,1,590,0.1,531.0,223.02,False
+#BC10300,2026-05-25,cust_0147@outlook.com,Hand-poured Diffuser,1,410,0.15,348.5,174.25,False
+#BC10141,2026-05-23,cust_0004@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10281,2026-05-05,cust_0108@outlook.com,Minimalist Wall Clock,2,590,0.0,1180.0,495.6,False
+#BC10153,2026-05-07,cust_0057@webmail.co.za,Woven Storage Basket,3,340,0.0,1020.0,530.4,False
+#BC10462,2026-05-07,cust_0104@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10262,2026-05-21,cust_0016@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10350,2026-05-02,cust_0180@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10122,2026-05-14,cust_0093@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10009,2026-05-24,cust_0147@outlook.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10299,2026-05-15,cust_0084@outlook.com,Hand-poured Diffuser,2,410,0.2,656.0,328.0,False
+#BC10212,2026-05-29,cust_0088@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10366,2026-05-18,cust_0073@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10195,2026-05-13,cust_0120@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10412,2026-05-21,cust_0053@gmail.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10101,2026-05-04,cust_0020@gmail.com,Woven Storage Basket,1,340,0.2,272.0,141.44,False
+#BC10279,2026-05-21,cust_0030@gmail.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10117,2026-05-23,CUST_0147@OUTLOOK.COM,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10059,2026-05-12,cust_0048@gmail.com,Bamboo Cutting Board Set,1,295,0.1,265.5,153.99,False
+#BC10361,2026-05-09,cust_0103@webmail.co.za,Scented Soy Candle 200ml,1,480,0.2,384.0,211.2,False
+#BC10445,29-05-2026,cust_0060@gmail.com,Minimalist Wall Clock,1,590,0.1,531.0,223.02,False
+#BC10280,2026-05-18,cust_0093@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10511,2026-05-19,cust_0073@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10494,2026-05-15,CUST_0162@GMAIL.COM,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10439,2026-05-28,cust_0134@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10473,2026-05-30,cust_0093@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10321,2026-05-23,cust_0093@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10503,2026-05-03,cust_0034@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10514,2026-05-30,cust_0010@webmail.co.za,Minimalist Wall Clock,1,590,0.1,531.0,223.02,False
+#BC10125,2026-05-04,cust_0153@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10150,2026-05-02,cust_0088@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10502,2026-05-07,cust_0134@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10062,2026-05-20,cust_0172@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10443,2026-05-05,cust_0030@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10342,2026-05-29,cust_0073@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10423,2026-05-10,cust_0153@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10006,2026-05-08,cust_0159@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10340,08-05-2026,cust_0084@outlook.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10018,2026-05-10,cust_0140@webmail.co.za,Cotton Throw Blanket,3,780,0.1,2106.0,947.7,False
+#BC10191,2026-05-02,cust_0156@outlook.com,Ceramic Pour-Over Set,1,950,0.2,760.0,304.0,False
+#BC10157,2026-05-25,cust_0147@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10237,14-05-2026,cust_0004@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10373,2026-05-14,cust_0011@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10311,2026-05-28,cust_0177@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10438,2026-05-10,cust_0084@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10000,2026-05-07,cust_0073@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10060,2026-05-25,cust_0153@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10164,2026-05-30,cust_0021@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10108,2026-05-27,cust_0140@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10427,2026-05-01,cust_0060@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10357,2026-05-04,cust_0134@gmail.com,Woven Storage Basket,1,340,0.2,272.0,141.44,False
+#BC10529,2026-05-18,cust_0031@webmail.co.za,Ceramic Pour-Over Set,1,950,0.15,807.5,323.0,False
+#BC10138,2026-05-05,cust_0119@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10272,2026-05-21,cust_0119@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10388,2026-05-12,cust_0148@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10188,2026-05-21,cust_0041@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10435,2026-05-28,cust_0153@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10096,2026-05-13,cust_0159@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10343,2026-05-05,cust_0062@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10286,2026-05-08,cust_0027@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10055,2026-05-13,cust_0172@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10269,2026-05-20,cust_0052@webmail.co.za,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10068,2026-05-01,cust_0099@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10472,2026-05-30,cust_0148@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10003,2026-05-10,cust_0115@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10285,2026-05-29,cust_0164@gmail.com,Linen Table Runner,3,620,0.1,1674.0,803.52,False
+#BC10010,2026-05-08,cust_0074@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10404,2026-05-19,cust_0057@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10048,2026-05-07,cust_0078@webmail.co.za,Hand-poured Diffuser,1,410,0.15,348.5,174.25,False
+#BC10383,2026-05-05,cust_0093@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10467,2026-05-11,cust_0140@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10042,2026-05-24,cust_0010@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10115,2026-05-29,cust_0101@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10026,2026-05-26,cust_0092@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10329,2026-05-15,cust_0108@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10184,2026-05-21,cust_0153@webmail.co.za,Hand-poured Diffuser,3,410,0.0,1230.0,615.0,False
+#BC10525,2026-05-10,cust_0093@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10088,2026-05-04,cust_0084@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10295,2026-05-17,cust_0031@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10297,2026-05-18,cust_0112@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10521,2026-05-10,cust_0030@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10129,2026-05-12,cust_0138@outlook.com,Woven Storage Basket,2,340,0.2,544.0,282.88,False
+#BC10012,2026-05-18,cust_0153@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10487,2026-05-24,cust_0032@webmail.co.za,Bamboo Cutting Board Set,1,295,0.15,250.75,145.44,False
+#BC10152,2026-05-21,cust_0030@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10079,2026-05-26,cust_0073@gmail.com,Linen Table Runner,1,620,0.1,558.0,267.84,False
+#BC10331,2026-05-17,cust_0108@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10241,2026-05-05,cust_0030@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10076,2026-05-05,cust_0052@webmail.co.za,Woven Storage Basket,1,340,0.0,0.0,0.0,True
+#BC10330,2026-05-14,cust_0030@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10089,2026-05-19,cust_0090@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10124,2026-05-03,cust_0112@outlook.com,Hand-poured Diffuser,1,410,0.0,0.0,0.0,True
+#BC10174,2026-05-20,cust_0088@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10352,2026-05-03,CUST_0148@OUTLOOK.COM,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10250,2026-05-27,cust_0084@outlook.com,Bamboo Cutting Board Set,2,295,0.0,590.0,342.2,False
+#BC10432,2026-05-17,cust_0093@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10024,2026-05-30,cust_0156@outlook.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10161,2026-05-25,cust_0045@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10399,2026-05-14,cust_0010@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10182,2026-05-02,cust_0116@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10478,2026-05-02,cust_0172@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10119,2026-05-13,cust_0153@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10425,2026-05-27,cust_0097@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10058,2026-05-01,cust_0060@gmail.com,Scented Soy Candle 200ml,2,480,0.0,960.0,528.0,False
+#BC10168,2026-05-20,cust_0127@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10081,2026-05-24,cust_0002@gmail.com,Bamboo Cutting Board Set,2,295,0.2,472.0,273.76,False
+#BC10420,2026-05-22,cust_0169@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10461,2026-05-29,cust_0060@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10226,2026-05-22,cust_0084@outlook.com,Scented Soy Candle 200ml,2,480,0.0,960.0,528.0,False
+#BC10365,2026-05-28,cust_0093@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10221,2026-05-03,cust_0138@outlook.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10518,2026-05-29,cust_0012@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10410,2026-05-22,cust_0120@webmail.co.za,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10336,2026-05-26,cust_0119@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10304,2026-05-30,cust_0107@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10083,2026-05-17,cust_0084@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10092,20-05-2026,cust_0147@outlook.com,Bamboo Cutting Board Set,2,295,0.0,0.0,0.0,True
+#BC10407,2026-05-01,cust_0160@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10046,2026-05-06,cust_0027@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10185,2026-05-22,CUST_0027@WEBMAIL.CO.ZA,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10227,2026-05-20,cust_0153@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10301,2026-05-17,cust_0120@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10072,2026-05-29,cust_0050@webmail.co.za,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10015,2026-05-18,cust_0153@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10231,2026-05-10,cust_0017@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10537,2026-05-22,cust_0030@gmail.com,Hand-poured Diffuser,1,410,0.2,0.0,0.0,True
+#BC10278,2026-05-18,cust_0127@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10517,2026-05-10,cust_0153@webmail.co.za,Scented Soy Candle 200ml,3,480,0.0,1440.0,792.0,False
+#BC10039,2026-05-12,cust_0108@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10316,2026-05-22,cust_0031@webmail.co.za,Woven Storage Basket,1,340,0.15,289.0,150.28,False
+#BC10339,2026-05-19,cust_0138@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10238,2026-05-26,cust_0156@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10137,2026-05-19,cust_0090@outlook.com,Woven Storage Basket,2,340,0.1,612.0,318.24,False
+#BC10025,2026-05-08,CUST_0172@OUTLOOK.COM,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10346,2026-05-24,cust_0027@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10453,2026-05-17,cust_0123@outlook.com,Minimalist Wall Clock,1,590,0.1,531.0,223.02,False
+#BC10061,2026-05-11,cust_0039@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10510,2026-05-04,cust_0107@webmail.co.za,Cotton Throw Blanket,1,780,0.15,663.0,298.35,False
+#BC10011,2026-05-05,cust_0042@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10240,2026-05-14,CUST_0147@OUTLOOK.COM,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10017,2026-05-18,cust_0074@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10444,22-05-2026,cust_0073@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10067,2026-05-12,cust_0138@outlook.com,Cotton Throw Blanket,1,780,0.0,0.0,0.0,True
+#BC10430,2026-05-26,cust_0032@webmail.co.za,Cotton Throw Blanket,3,780,0.0,2340.0,1053.0,False
+#BC10209,2026-05-07,cust_0138@outlook.com,Ceramic Pour-Over Set,1,950,0.0,0.0,0.0,True
+#BC10112,2026-05-05,cust_0093@gmail.com,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10479,2026-05-21,cust_0169@outlook.com,Linen Table Runner,1,620,0.1,558.0,267.84,False
+#BC10213,13-05-2026,cust_0039@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10106,2026-05-27,cust_0099@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10004,30-05-2026,cust_0159@outlook.com,Cotton Throw Blanket,1,780,0.15,663.0,298.35,False
+#BC10507,2026-05-22,cust_0093@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10102,2026-05-14,cust_0060@gmail.com,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10322,2026-05-08,cust_0153@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10313,2026-05-21,cust_0008@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10253,2026-05-08,cust_0119@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10356,2026-05-23,cust_0172@outlook.com,Scented Soy Candle 200ml,1,480,0.15,408.0,224.4,False
+#BC10263,2026-05-12,cust_0127@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10251,2026-05-29,cust_0084@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10093,2026-05-20,cust_0140@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10159,2026-05-19,cust_0050@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10441,2026-05-30,cust_0172@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10001,2026-05-23,cust_0169@outlook.com,Scented Soy Candle 200ml,2,480,0.2,768.0,422.4,False
+#BC10037,2026-05-26,cust_0107@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10333,2026-05-30,cust_0027@webmail.co.za,Hand-poured Diffuser,1,410,0.1,369.0,184.5,False
+#BC10166,2026-05-02,cust_0097@webmail.co.za,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10528,2026-05-10,cust_0172@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10002,2026-05-20,cust_0039@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10095,2026-05-06,CUST_0134@GMAIL.COM,Minimalist Wall Clock,1,590,0.15,501.5,210.63,False
+#BC10023,2026-05-07,cust_0027@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,0.0,0.0,True
+#BC10259,2026-05-02,cust_0053@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10392,2026-05-20,cust_0156@outlook.com,Cotton Throw Blanket,1,780,0.2,624.0,280.8,False
+#BC10284,2026-05-11,cust_0019@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10211,2026-05-20,cust_0088@gmail.com,Hand-poured Diffuser,1,410,0.15,348.5,174.25,False
+#BC10133,2026-05-06,cust_0120@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10466,2026-05-25,cust_0159@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10489,2026-05-29,cust_0097@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10345,05-05-2026,cust_0178@outlook.com,Minimalist Wall Clock,1,590,0.0,0.0,0.0,True
+#BC10142,2026-05-30,cust_0042@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10376,2026-05-05,cust_0127@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,0.0,0.0,True
+#BC10349,2026-05-08,cust_0119@outlook.com,Bamboo Cutting Board Set,1,295,0.2,236.0,136.88,False
+#BC10229,07-05-2026,cust_0178@outlook.com,Cotton Throw Blanket,1,780,0.15,663.0,298.35,False
+#BC10454,2026-05-27,cust_0031@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10246,21-05-2026,cust_0027@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10496,2026-05-06,cust_0112@outlook.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10085,2026-05-11,cust_0030@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10249,2026-05-17,cust_0127@webmail.co.za,Scented Soy Candle 200ml,1,480,0.2,384.0,211.2,False
+#BC10154,2026-05-15,cust_0093@gmail.com,Linen Table Runner,1,620,0.2,496.0,238.08,False
+#BC10181,2026-05-19,cust_0172@outlook.com,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10335,2026-05-27,cust_0096@gmail.com,Linen Table Runner,1,620,0.15,527.0,252.96,False
+#BC10074,2026-05-25,cust_0112@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10296,2026-05-02,cust_0050@webmail.co.za,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10247,2026-05-21,cust_0060@gmail.com,Hand-poured Diffuser,1,410,0.15,348.5,174.25,False
+#BC10539,2026-05-24,cust_0026@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10128,2026-05-10,cust_0016@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10455,2026-05-22,cust_0148@outlook.com,Woven Storage Basket,1,340,0.0,0.0,0.0,True
+#BC10020,2026-05-19,cust_0078@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10424,2026-05-03,cust_0016@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10381,25-05-2026,cust_0148@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10448,2026-05-30,cust_0041@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10291,2026-05-12,cust_0041@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10097,2026-05-18,cust_0023@gmail.com,Linen Table Runner,1,620,0.1,558.0,267.84,False
+#BC10375,2026-05-03,cust_0073@gmail.com,Minimalist Wall Clock,3,590,0.0,1770.0,743.4,False
+#BC10030,2026-05-26,cust_0071@outlook.com,Ceramic Pour-Over Set,1,950,0.2,760.0,304.0,False
+#BC10290,2026-05-24,cust_0030@gmail.com,Bamboo Cutting Board Set,2,295,0.0,590.0,342.2,False
+#BC10252,2026-05-25,cust_0147@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10069,13-05-2026,cust_0002@gmail.com,Woven Storage Basket,2,340,0.1,612.0,318.24,False
+#BC10087,2026-05-16,CUST_0153@WEBMAIL.CO.ZA,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10353,2026-05-15,cust_0112@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10114,2026-05-07,cust_0104@outlook.com,Scented Soy Candle 200ml,1,480,0.0,0.0,0.0,True
+#BC10422,2026-05-16,cust_0120@webmail.co.za,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10501,2026-05-19,cust_0042@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10433,2026-05-08,cust_0153@webmail.co.za,Minimalist Wall Clock,1,590,0.2,472.0,198.24,False
+#BC10196,2026-05-30,cust_0106@outlook.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10167,2026-05-20,cust_0104@outlook.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10104,2026-05-20,cust_0134@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10320,2026-05-30,cust_0148@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10488,2026-05-07,cust_0153@webmail.co.za,Bamboo Cutting Board Set,1,295,0.1,265.5,153.99,False
+#BC10229,07-05-2026,cust_0178@outlook.com,Cotton Throw Blanket,1,780,0.15,663.0,298.35,False
+#BC10077,2026-05-19,cust_0127@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10192,2026-05-10,cust_0140@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10054,2026-05-07,cust_0030@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10019,2026-05-24,cust_0093@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10531,2026-05-24,cust_0134@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10178,2026-05-16,cust_0096@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10257,2026-05-14,cust_0027@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10255,2026-05-08,cust_0093@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10215,2026-05-01,cust_0060@gmail.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10482,2026-05-25,cust_0108@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10193,2026-05-11,cust_0108@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10386,2026-05-09,cust_0165@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10130,2026-05-25,cust_0089@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10256,2026-05-15,cust_0162@gmail.com,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10100,2026-05-21,cust_0017@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10171,2026-05-10,cust_0093@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10509,2026-05-04,cust_0147@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10442,2026-05-07,cust_0034@gmail.com,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10520,2026-05-27,cust_0113@webmail.co.za,Woven Storage Basket,1,340,0.2,272.0,141.44,False
+#BC10143,2026-05-13,cust_0078@webmail.co.za,Scented Soy Candle 200ml,3,480,0.15,1224.0,673.2,False
+#BC10419,2026-05-16,cust_0060@gmail.com,Minimalist Wall Clock,2,590,0.0,0.0,0.0,True
+#BC10470,2026-05-21,cust_0063@outlook.com,Cotton Throw Blanket,1,780,0.0,0.0,0.0,True
+#BC10202,2026-05-04,cust_0140@webmail.co.za,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10200,2026-05-13,cust_0053@gmail.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10315,2026-05-11,CUST_0010@WEBMAIL.CO.ZA,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10148,2026-05-30,cust_0096@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10268,2026-05-24,cust_0103@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10121,11-05-2026,cust_0093@gmail.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10136,2026-05-14,cust_0148@outlook.com,Linen Table Runner,3,620,0.2,1488.0,714.24,False
+#BC10159,2026-05-19,cust_0050@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10516,2026-05-24,cust_0062@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10057,14-05-2026,cust_0030@gmail.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10378,2026-05-19,cust_0162@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10194,2026-05-16,cust_0176@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10270,2026-05-20,cust_0153@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10457,2026-05-27,cust_0027@webmail.co.za,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10063,2026-05-04,cust_0027@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10393,2026-05-13,CUST_0127@WEBMAIL.CO.ZA,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10070,07-05-2026,cust_0120@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10429,2026-05-21,cust_0084@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10505,2026-05-15,cust_0073@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10271,2026-05-03,cust_0099@webmail.co.za,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10475,2026-05-28,cust_0093@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10266,2026-05-02,cust_0057@webmail.co.za,Linen Table Runner,3,620,0.0,1860.0,892.8,False
+#BC10538,02-05-2026,cust_0093@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10440,2026-05-02,cust_0049@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10169,2026-05-21,cust_0140@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10036,2026-05-14,cust_0153@webmail.co.za,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10243,2026-05-14,cust_0069@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10082,2026-05-03,cust_0034@gmail.com,Hand-poured Diffuser,1,410,0.1,369.0,184.5,False
+#BC10260,2026-05-21,cust_0156@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10348,2026-05-05,cust_0180@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10372,2026-05-09,cust_0147@outlook.com,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10314,01-05-2026,cust_0045@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10022,2026-05-23,cust_0027@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10337,2026-05-10,cust_0119@outlook.com,Woven Storage Basket,2,340,0.1,612.0,318.24,False
+#BC10308,2026-05-01,cust_0012@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10530,2026-05-13,cust_0112@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10239,2026-05-05,cust_0073@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10220,13-05-2026,cust_0134@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10013,2026-05-11,cust_0084@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10451,2026-05-05,cust_0030@gmail.com,Woven Storage Basket,1,340,0.15,289.0,150.28,False
+#BC10160,2026-05-30,cust_0119@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10072,2026-05-29,cust_0050@webmail.co.za,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10177,2026-05-15,cust_0103@webmail.co.za,Woven Storage Basket,1,340,0.15,289.0,150.28,False
+#BC10276,2026-05-18,cust_0027@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10367,2026-05-05,cust_0084@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10035,2026-05-22,cust_0159@outlook.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10326,2026-05-19,cust_0016@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10207,2026-05-15,cust_0030@gmail.com,Cotton Throw Blanket,3,780,0.0,2340.0,1053.0,False
+#BC10225,2026-05-27,cust_0096@gmail.com,Minimalist Wall Clock,3,590,0.0,1770.0,743.4,False
+#BC10120,2026-05-04,cust_0060@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10216,2026-05-10,cust_0027@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10029,2026-05-23,cust_0030@gmail.com,Cotton Throw Blanket,3,780,0.0,2340.0,1053.0,False
+#BC10347,2026-05-06,cust_0008@gmail.com,Minimalist Wall Clock,1,590,0.15,501.5,210.63,False
+#BC10188,2026-05-21,cust_0041@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10524,2026-05-26,cust_0120@webmail.co.za,Linen Table Runner,1,620,0.2,496.0,238.08,False
+#BC10325,2026-05-30,cust_0069@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10180,09-05-2026,cust_0096@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10406,2026-05-11,cust_0010@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10233,2026-05-05,cust_0050@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10471,2026-05-18,cust_0133@webmail.co.za,Minimalist Wall Clock,2,590,0.0,1180.0,495.6,False
+#BC10468,2026-05-20,cust_0073@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10165,2026-05-20,cust_0142@outlook.com,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10126,2026-05-24,cust_0084@outlook.com,Woven Storage Basket,2,340,0.0,0.0,0.0,True
+#BC10535,2026-05-09,cust_0174@gmail.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10264,21-05-2026,cust_0138@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10064,2026-05-05,cust_0042@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10493,2026-05-22,cust_0048@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10214,2026-05-20,cust_0060@gmail.com,Scented Soy Candle 200ml,3,480,0.0,1440.0,792.0,False
+#BC10513,2026-05-21,cust_0108@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10384,2026-05-05,cust_0127@webmail.co.za,Scented Soy Candle 200ml,2,480,0.0,960.0,528.0,False
+#BC10338,2026-05-20,cust_0140@webmail.co.za,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10492,2026-05-03,cust_0048@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10175,2026-05-08,cust_0041@gmail.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10398,2026-05-05,cust_0156@outlook.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10484,2026-05-09,cust_0108@outlook.com,Hand-poured Diffuser,1,410,0.2,328.0,164.0,False
+#BC10172,2026-05-08,cust_0119@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10332,2026-05-10,cust_0148@outlook.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10032,2026-05-06,cust_0153@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10031,2026-05-30,cust_0093@gmail.com,Ceramic Pour-Over Set,1,950,0.15,0.0,0.0,True
+#BC10232,2026-05-19,cust_0005@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10235,17-05-2026,cust_0138@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10374,29-05-2026,cust_0030@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10397,2026-05-13,cust_0061@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10408,2026-05-28,cust_0153@webmail.co.za,Cotton Throw Blanket,2,780,0.0,1560.0,702.0,False
+#BC10187,2026-05-09,cust_0148@outlook.com,Bamboo Cutting Board Set,1,295,0.1,265.5,153.99,False
+#BC10173,2026-05-23,cust_0031@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10418,2026-05-18,cust_0078@webmail.co.za,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10389,2026-05-01,cust_0032@webmail.co.za,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10522,2026-05-11,cust_0016@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10303,20-05-2026,cust_0031@webmail.co.za,Scented Soy Candle 200ml,1,480,0.1,432.0,237.6,False
+#BC10038,2026-05-22,cust_0178@outlook.com,Woven Storage Basket,1,340,0.2,272.0,141.44,False
+#BC10265,2026-05-16,cust_0093@gmail.com,Ceramic Pour-Over Set,2,950,0.0,1900.0,760.0,False
+#BC10287,2026-05-27,cust_0041@gmail.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10474,2026-05-02,cust_0156@outlook.com,Minimalist Wall Clock,2,590,0.1,1062.0,446.04,False
+#BC10014,2026-05-12,cust_0050@webmail.co.za,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10094,06-05-2026,cust_0108@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10016,2026-05-13,cust_0127@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10391,2026-05-12,cust_0099@webmail.co.za,Minimalist Wall Clock,1,590,0.1,531.0,223.02,False
+#BC10341,2026-05-05,cust_0057@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,0.0,0.0,True
+#BC10217,2026-05-30,cust_0074@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10289,2026-05-27,cust_0027@webmail.co.za,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10413,2026-05-26,cust_0071@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10386,2026-05-09,cust_0165@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10078,2026-05-24,cust_0162@gmail.com,Woven Storage Basket,1,340,0.1,306.0,159.12,False
+#BC10091,2026-05-06,cust_0108@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10387,2026-05-06,cust_0060@gmail.com,Hand-poured Diffuser,1,410,0.1,369.0,184.5,False
+#BC10183,2026-05-06,cust_0156@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10449,2026-05-12,cust_0088@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10380,2026-05-19,cust_0027@webmail.co.za,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10323,2026-05-14,cust_0010@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10491,2026-05-11,cust_0093@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10267,2026-05-26,cust_0147@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10190,2026-05-03,cust_0134@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10158,2026-05-02,cust_0091@gmail.com,Bamboo Cutting Board Set,2,295,0.0,590.0,342.2,False
+#BC10109,2026-05-01,cust_0093@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10364,2026-05-24,cust_0166@webmail.co.za,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10135,2026-05-19,cust_0073@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10245,2026-05-16,cust_0030@gmail.com,Linen Table Runner,2,620,0.0,1240.0,595.2,False
+#BC10274,2026-05-20,cust_0138@outlook.com,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10147,2026-05-25,cust_0048@gmail.com,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10105,2026-05-06,cust_0116@gmail.com,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10294,2026-05-09,cust_0180@webmail.co.za,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10324,2026-05-30,cust_0062@gmail.com,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10110,2026-05-19,cust_0147@outlook.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10005,2026-05-18,cust_0159@outlook.com,Linen Table Runner,2,620,0.2,992.0,476.16,False
+#BC10144,2026-05-01,cust_0093@gmail.com,Hand-poured Diffuser,2,410,0.0,820.0,410.0,False
+#BC10103,2026-05-23,cust_0062@gmail.com,Ceramic Pour-Over Set,1,950,0.15,807.5,323.0,False
+#BC10210,2026-05-05,cust_0108@outlook.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10446,2026-05-13,cust_0030@gmail.com,Woven Storage Basket,1,340,0.0,340.0,176.8,False
+#BC10041,2026-05-07,cust_0048@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10362,2026-05-13,cust_0073@gmail.com,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10377,2026-05-13,cust_0093@gmail.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10254,2026-05-08,cust_0147@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10146,2026-05-19,cust_0018@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10086,2026-05-23,cust_0034@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10431,2026-05-04,cust_0073@gmail.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10065,2026-05-30,cust_0148@outlook.com,Hand-poured Diffuser,1,410,0.0,410.0,205.0,False
+#BC10205,2026-05-21,cust_0012@webmail.co.za,Minimalist Wall Clock,1,590,0.0,590.0,247.8,False
+#BC10044,2026-05-18,cust_0113@webmail.co.za,Linen Table Runner,1,620,0.1,0.0,0.0,True
+#BC10027,2026-05-11,cust_0128@outlook.com,Woven Storage Basket,1,340,0.0,0.0,0.0,True
+#BC10080,2026-05-13,cust_0053@gmail.com,Linen Table Runner,1,620,0.0,620.0,297.6,False
+#BC10437,2026-05-15,CUST_0127@WEBMAIL.CO.ZA,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10113,2026-05-21,cust_0137@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10204,2026-05-01,cust_0169@outlook.com,Cotton Throw Blanket,1,780,0.1,702.0,315.9,False
+#BC10519,2026-05-28,cust_0041@gmail.com,Woven Storage Basket,2,340,0.0,680.0,353.6,False
+#BC10411,2026-05-06,cust_0084@outlook.com,Cotton Throw Blanket,1,780,0.0,780.0,351.0,False
+#BC10008,2026-05-24,cust_0073@gmail.com,Bamboo Cutting Board Set,1,295,0.0,295.0,171.1,False
+#BC10073,2026-05-14,cust_0063@outlook.com,Ceramic Pour-Over Set,1,950,0.0,950.0,380.0,False
+#BC10400,2026-05-29,cust_0158@webmail.co.za,Scented Soy Candle 200ml,1,480,0.0,480.0,264.0,False
+#BC10118,12-05-2026,cust_0127@webmail.co.za,Ceramic Pour-Over Set,1,950,0.1,855.0,342.0,False
+#BC10206,30-05-2026,CUST_0048@GMAIL.COM,Woven Storage Basket,1,340,0.0,340.0,176.8,False
