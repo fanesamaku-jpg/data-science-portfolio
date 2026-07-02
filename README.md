@@ -1,6 +1,6 @@
 # Data Science Portfolio — Fanesa Maku
 
-A collection of end-to-end data analysis projects covering customer analytics and sales performance, built as part of the IBM Data Science Professional Certificate.
+A collection of end-to-end data analysis projects covering customer analytics, sales performance, and business intelligence reporting — built as part of the IBM Data Science Professional Certificate, alongside real service offerings developed for Elara.
 
 Each project includes data preparation, exploratory analysis, visualisation, modelling (where relevant), and a business insights report translating findings into concrete recommendations.
 
@@ -53,6 +53,48 @@ Analyses two years of transactional sales data across regions, channels, categor
 **Tech stack:** Python, pandas, numpy, matplotlib, seaborn
 
 **Outputs:** 6 charts covering monthly revenue trend, category performance, regional breakdown, sales rep performance, channel analysis, and discount impact.
+
+---
+
+## Project 3: Inbox Intelligence Report
+
+**Folder:** `inbox-intelligence-report/`
+
+Treats a business inbox as an unanalyzed operational dataset, surfacing revenue-relevant risk hidden inside response patterns, volume, and unanswered threads. This is the analysis engine behind Elara's Inbox Intelligence Report service offering.
+
+**What it covers:**
+- Response time by client category
+- Email volume by day and hour vs. support coverage
+- Action vs. noise ratio (how much of the inbox needs a real decision)
+- Revenue at risk from missed SLAs and unanswered threads
+
+**Key results (synthetic 60-day dataset):**
+- Repeat clients had the slowest average response time (24.4 hrs) of any category — worse than brand-new inquiries
+- R109,280.59 in deal value attached to threads that were never answered or breached a 48-hour SLA
+- 63.6% of inbox volume required an actual decision; the rest was noise
+
+**Tech stack:** Python, pandas, numpy, matplotlib
+
+---
+
+## Project 4: Monthly Business Reporting
+
+**Folder:** `monthly-business-reporting/`
+
+Converts raw order-level sales data into a monthly business report covering revenue, margin, product performance, and customer behaviour — the engine behind Elara's Monthly Business Reporting service, the lead offer in its commercial lineup.
+
+**What it covers:**
+- Revenue, margin, and average order value summary
+- Top and bottom performing products by revenue and margin
+- Repeat vs. new customer behaviour and repeat purchase rate
+- Automated dashboard visualisation
+
+**Key results (sample dataset):**
+- Total revenue: R349,000 | Margin: 46.7%
+- Repeat customer rate: 72.8%
+- Clear separation of top-margin vs. low-margin products for pricing decisions
+
+**Tech stack:** Python, pandas, numpy, matplotlib
 
 ---
 
