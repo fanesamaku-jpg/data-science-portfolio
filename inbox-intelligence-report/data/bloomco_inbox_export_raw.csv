@@ -1,0 +1,427 @@
+email_id,received_at,sender,category,subject,needs_action,response_time_hours,estimated_deal_value_zar,is_priority_client
+EM-1354,2026-04-30 18:56:59,CONTACT781@OUTLOOK.COM,Supplier,Invoice from supplier,True,15.6,,False
+EM-1269,2026-04-11 08:15:49,contact731@outlook.com,Supplier,Invoice from supplier,True,2.3,,False
+EM-1088,2026-04-12 06:07:00,contact422@yahoo.com,New Inquiry,Product question,True,25.4,1342.73,False
+EM-1081,2026-04-04 13:03:22,contact805@customerdomain.co.za,New Inquiry,Product question,True,17.9,2246.68,False
+EM-1016,2026-04-26 15:37:36,contact231@customerdomain.co.za,Repeat Client,Re: Invoice #3705,True,4.6,,False
+EM-1347,01/05/2026 21:00,contact280@outlook.com,New Inquiry,Pricing for bulk order,True,2.1,,False
+EM-1189,2026-05-13 08:04:25,contact999@outlook.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1144,2026-05-11 15:17:50,contact687@customerdomain.co.za,Wholesale,Bulk order — 200 units,True,,14928.63,False
+EM-1027,2026-05-27 14:03:18,contact140@gmail.com,Supplier,Invoice from supplier,True,3.5,,False
+EM-1175,2026-04-28 08:41:12,contact359@gmail.com,Repeat Client,Quick question about my last order,True,14.9,5439.22,False
+EM-1231,2026-04-07 08:34:16,contact146@customerdomain.co.za,Supplier,Invoice from supplier,True,9.9,,False
+EM-1310,2026-04-10 09:06:02,contact980@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1126,2026-05-17 12:06:31,contact758@gmail.com,Internal,Team sync notes,False,,,False
+EM-1067,2026-05-13 06:57:43,contact927@customerdomain.co.za,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1366,2026-05-16 23:29:58,contact753@yahoo.com,Internal,Team sync notes,False,,,False
+EM-1262,2026-04-03 16:01:58,contact728@customerdomain.co.za,Repeat Client,Following up on quote,True,9.1,4565.12,False
+EM-1083,2026-04-13 13:45:54,contact414@yahoo.com,Internal,Re: This week's numbers,False,,,False
+EM-1294,2026-04-26 09:24:13,contact404@gmail.com,New Inquiry,Can I get a sample first?,True,33.5,,False
+EM-1209,2026-05-02 13:25:13,contact241@outlook.com,New Inquiry,Pricing for bulk order,True,27.1,683.58,False
+EM-1014,2026-04-01 16:19:57,marcus@retailgroupSA.com,Repeat Client,Re: Invoice #9689,True,,,True
+EM-1260,2026-05-25 15:07:04,contact178@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1015,2026-05-26 02:02:14,thandi@boutiquehaus.co.za,Repeat Client,Quick question about my last order,True,,4415.92,True
+EM-1288,2026-05-18 10:56:55,contact760@outlook.com,Repeat Client,Re: Invoice #3733,True,17.1,2509.78,False
+EM-1205,2026-04-30 08:33:45,contact444@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,0.5,,False
+EM-1073,2026-04-22 00:12:45,contact222@outlook.com,Internal,Team sync notes,False,,,False
+EM-1314,2026-05-11 10:40:59,contact235@customerdomain.co.za,Internal,Marketing calendar draft,False,,,False
+EM-1204,2026-05-09 03:39:01,contact727@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1214,2026-05-25 10:35:48,naledi@homewarescape.co.za,Repeat Client,Following up on quote,True,,,True
+EM-1273,2026-04-03 14:43:08,contact304@outlook.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1224,2026-04-12 10:29:01,contact809@outlook.com,Supplier,Stock delivery confirmation,True,3.4,,False
+EM-1390,2026-04-27 13:11:19,contact444@yahoo.com,Repeat Client,Following up on quote,True,8.3,2932.29,False
+EM-1061,2026-04-22 13:53:39,contact785@gmail.com,Wholesale,Bulk order — 200 units,True,1.8,12664.68,False
+EM-1103,2026-04-30 01:48:23,contact202@customerdomain.co.za,New Inquiry,Do you ship to Cape Town?,True,,,False
+EM-1040,2026-05-05 15:13:47,contact385@gmail.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1124,2026-04-06 15:05:54,contact116@outlook.com,Internal,Re: This week's numbers,False,,,False
+EM-1251,2026-04-05 17:02:48,contact160@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1155,2026-05-03 15:14:06,contact153@yahoo.com,Repeat Client,Re: Reorder for next month,True,51.8,,False
+EM-1080,2026-04-26 10:40:12,contact881@outlook.com,New Inquiry,Do you ship to Cape Town?,True,6.3,,False
+EM-1416,2026-04-13 08:46:27,contact764@outlook.com,New Inquiry,Interested in wholesale pricing,True,54.2,,False
+EM-1408,2026-04-11 09:28:04,contact720@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1127,2026-05-02 09:34:29,contact554@gmail.com,Repeat Client,Re: Reorder for next month,True,24.2,,False
+EM-1191,2026-05-22 10:05:38,contact228@yahoo.com,New Inquiry,Pricing for bulk order,True,37.0,,False
+EM-1299,2026-04-27 15:09:22,contact601@outlook.com,New Inquiry,Pricing for bulk order,True,10.9,,False
+EM-1323,2026-05-20 08:38:52,contact790@gmail.com,New Inquiry,Do you ship to Cape Town?,True,5.0,1445.09,False
+EM-1263,2026-04-29 16:17:02,contact796@customerdomain.co.za,New Inquiry,Interested in wholesale pricing,True,61.8,2448.66,False
+EM-1134,2026-04-28 15:06:39,contact965@yahoo.com,Supplier,Stock delivery confirmation,True,28.2,,False
+EM-1282,2026-05-12 11:56:46,contact744@outlook.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1066,2026-04-18 02:25:43,contact824@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1359,2026-05-17 13:17:27,contact659@customerdomain.co.za,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1164,2026-04-13 10:31:12,contact480@gmail.com,New Inquiry,Pricing for bulk order,True,8.7,,False
+EM-1271,2026-05-01 15:06:00,contact811@outlook.com,Supplier,Invoice from supplier,True,34.7,,False
+EM-1107,2026-05-08 08:24:00,contact567@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1301,2026-05-22 15:17:57,contact750@yahoo.com,New Inquiry,Interested in wholesale pricing,True,11.2,2175.95,False
+EM-1128,2026-05-20 09:01:09,contact490@yahoo.com,New Inquiry,Can I get a sample first?,True,15.7,2951.84,False
+EM-1123,2026-04-11 08:08:49,contact233@yahoo.com,New Inquiry,Do you ship to Cape Town?,True,39.1,2428.11,False
+EM-1244,2026-05-25 11:12:57,CONTACT174@OUTLOOK.COM,New Inquiry,Pricing for bulk order,True,7.0,2108.12,False
+EM-1266,2026-04-02 15:45:20,contact903@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1382,2026-04-19 17:10:16,contact636@gmail.com,Supplier,Stock delivery confirmation,True,2.2,,False
+EM-1290,2026-05-11 08:29:20,contact606@customerdomain.co.za,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1130,2026-05-01 13:17:25,contact508@customerdomain.co.za,New Inquiry,Interested in wholesale pricing,True,8.6,1912.1,False
+EM-1326,2026-05-01 16:58:41,dean@urbanstylestore.com,Repeat Client,Following up on quote,True,,2096.08,True
+EM-1247,2026-05-06 08:48:18,contact879@yahoo.com,New Inquiry,Do you ship to Cape Town?,True,1.6,1719.78,False
+EM-1365,2026-04-29 14:20:59,contact103@customerdomain.co.za,Wholesale,Wholesale account setup,True,19.5,14198.11,False
+EM-1387,2026-05-29 08:45:44,contact585@outlook.com,New Inquiry,Do you ship to Cape Town?,True,9.8,,False
+EM-1165,2026-04-03 15:08:45,contact327@customerdomain.co.za,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1056,2026-05-11 11:23:25,contact460@yahoo.com,Internal,Re: This week's numbers,False,,,False
+EM-1259,2026-05-01 11:48:08,contact387@gmail.com,Repeat Client,Quick question about my last order,True,15.2,,False
+EM-1136,2026-04-18 14:42:20,contact447@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1024,2026-05-15 16:14:46,dean@urbanstylestore.com,Repeat Client,Following up on quote,True,38.4,5429.19,True
+EM-1245,2026-04-24 11:16:59,contact294@gmail.com,New Inquiry,Can I get a sample first?,True,1.7,1825.97,False
+EM-1031,2026-04-26 09:15:00,contact406@gmail.com,Repeat Client,Quick question about my last order,True,15.2,3823.25,False
+EM-1105,2026-04-14 13:29:18,contact346@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,15.1,,False
+EM-1367,2026-05-23 14:54:19,contact600@yahoo.com,Internal,Team sync notes,False,,,False
+EM-1403,2026-04-13 16:45:07,contact710@yahoo.com,Repeat Client,Can we adjust delivery date?,True,7.8,3311.43,False
+EM-1319,2026-04-18 10:17:04,contact564@gmail.com,Internal,Re: This week's numbers,False,,,False
+EM-1037,2026-05-11 14:42:56,contact985@outlook.com,Repeat Client,Quick question about my last order,True,15.3,5420.49,False
+EM-1380,2026-04-21 12:34:32,contact191@outlook.com,Wholesale,Re: Wholesale terms,True,9.0,15714.64,False
+EM-1116,2026-04-12 08:52:28,contact817@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1153,2026-05-14 14:47:41,contact587@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1159,2026-05-03 16:43:04,contact889@gmail.com,Internal,Marketing calendar draft,False,,,False
+EM-1101,2026-05-23 09:39:31,contact489@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1201,2026-04-28 03:47:47,contact495@customerdomain.co.za,Supplier,Re: Packaging order,True,4.8,,False
+EM-1284,2026-04-20 13:12:58,contact291@yahoo.com,Repeat Client,Following up on quote,True,75.6,4362.82,False
+EM-1378,2026-05-07 13:50:59,contact863@customerdomain.co.za,Internal,Re: This week's numbers,False,,,False
+EM-1280,07/04/2026 09:31,contact839@customerdomain.co.za,Internal,Re: This week's numbers,False,,,False
+EM-1114,2026-05-09 09:25:31,contact966@yahoo.com,Repeat Client,Re: Reorder for next month,True,48.5,,False
+EM-1102,2026-05-13 03:13:36,contact394@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1305,2026-04-17 13:42:05,thandi@boutiquehaus.co.za,Repeat Client,Following up on quote,True,15.2,,True
+EM-1112,2026-05-19 17:15:59,contact652@yahoo.com,Wholesale,Bulk order — 200 units,True,32.5,9737.15,False
+EM-1055,2026-05-11 08:00:19,CONTACT525@GMAIL.COM,Repeat Client,Quick question about my last order,True,29.7,,False
+EM-1309,2026-05-05 02:19:36,contact724@outlook.com,New Inquiry,Can I get a sample first?,True,33.4,1614.95,False
+EM-1146,2026-05-01 02:59:31,contact636@gmail.com,New Inquiry,,True,11.1,,False
+EM-1353,2026-04-17 21:55:17,contact754@customerdomain.co.za,New Inquiry,Product question,True,7.8,,False
+EM-1249,2026-05-18 10:34:10,contact801@yahoo.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1239,2026-04-30 07:09:43,contact891@yahoo.com,New Inquiry,Do you ship to Cape Town?,True,8.6,448.51,False
+EM-1371,2026-05-26 11:02:20,contact974@gmail.com,Wholesale,Bulk order — 200 units,True,4.1,,False
+EM-1218,2026-04-19 02:08:15,contact956@customerdomain.co.za,Internal,Re: This week's numbers,False,,,False
+EM-1161,2026-05-22 16:20:10,contact866@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1157,2026-05-12 08:36:30,contact436@outlook.com,Repeat Client,Re: Invoice #2531,True,7.9,3654.04,False
+EM-1240,2026-05-24 14:13:33,contact670@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1241,2026-04-15 10:42:08,contact426@customerdomain.co.za,Repeat Client,Can we adjust delivery date?,True,24.9,3473.27,False
+EM-1279,2026-05-04 16:39:52,contact187@gmail.com,New Inquiry,Do you ship to Cape Town?,True,30.6,2325.72,False
+EM-1186,2026-05-20 11:29:12,contact817@outlook.com,Repeat Client,Following up on quote,True,2.9,6507.64,False
+EM-1154,2026-05-13 10:55:37,contact140@outlook.com,Repeat Client,Can we adjust delivery date?,True,27.0,,False
+EM-1320,2026-05-07 13:31:06,contact455@yahoo.com,New Inquiry,Do you ship to Cape Town?,True,21.3,2239.49,False
+EM-1082,2026-04-12 10:26:53,contact906@outlook.com,Wholesale,Re: Wholesale terms,True,10.8,,False
+EM-1053,2026-05-18 13:11:34,contact752@yahoo.com,Supplier,Re: Packaging order,True,2.6,,False
+EM-1084,08/04/2026 15:26,contact612@customerdomain.co.za,New Inquiry,Can I get a sample first?,True,87.1,,False
+EM-1368,2026-05-13 11:40:10,contact556@gmail.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1051,2026-05-16 14:41:49,contact224@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1098,2026-04-13 14:10:30,contact255@customerdomain.co.za,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1010,2026-05-09 10:40:14,contact369@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,30.2,1511.83,False
+EM-1364,2026-04-29 08:59:37,contact653@yahoo.com,Repeat Client,Following up on quote,True,13.1,4982.05,False
+EM-1142,2026-04-13 11:01:28,contact609@customerdomain.co.za,New Inquiry,Do you ship to Cape Town?,True,27.7,,False
+EM-1074,2026-04-19 14:19:36,contact878@yahoo.com,New Inquiry,Interested in wholesale pricing,True,4.8,2225.03,False
+EM-1417,2026-05-30 14:29:10,contact594@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1418,2026-05-18 15:24:30,contact958@outlook.com,Internal,Re: This week's numbers,False,,,False
+EM-1137,2026-05-22 15:06:51,contact245@gmail.com,New Inquiry,Interested in wholesale pricing,True,22.4,1416.53,False
+EM-1265,2026-05-12 15:15:18,contact235@gmail.com,New Inquiry,Do you ship to Cape Town?,True,,789.77,False
+EM-1023,2026-04-23 16:48:14,contact151@gmail.com,Repeat Client,Re: Reorder for next month,True,29.9,,False
+EM-1179,2026-04-06 15:39:14,contact461@customerdomain.co.za,Repeat Client,Following up on quote,True,12.6,,False
+EM-1195,2026-05-06 09:25:16,contact453@customerdomain.co.za,Repeat Client,Quick question about my last order,True,2.7,4874.72,False
+EM-1407,2026-04-01 09:40:52,contact818@outlook.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1261,2026-05-19 14:55:54,marcus@retailgroupSA.com,Repeat Client,Re: Reorder for next month,True,26.5,3585.62,True
+EM-1230,2026-05-09 08:37:38,contact573@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1393,2026-04-30 03:30:16,contact787@yahoo.com,Internal,Marketing calendar draft,False,,,False
+EM-1059,2026-05-11 09:19:02,dean@urbanstylestore.com,Repeat Client,Following up on quote,True,26.4,,True
+EM-1050,2026-04-18 01:50:44,contact209@customerdomain.co.za,New Inquiry,Do you ship to Cape Town?,True,18.3,2214.34,False
+EM-1038,2026-04-11 08:52:51,contact354@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1188,2026-05-26 14:36:55,contact590@customerdomain.co.za,Repeat Client,Can we adjust delivery date?,True,13.1,3844.4,False
+EM-1005,2026-04-08 17:55:43,contact146@outlook.com,New Inquiry,Product question,True,2.1,2591.45,False
+EM-1075,2026-05-18 08:49:48,contact155@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1047,2026-04-09 14:35:16,contact623@customerdomain.co.za,New Inquiry,Do you ship to Cape Town?,True,,,False
+EM-1046,2026-05-12 17:42:43,contact411@yahoo.com,New Inquiry,Do you ship to Cape Town?,True,19.9,763.86,False
+EM-1070,2026-04-09 15:29:33,thandi@boutiquehaus.co.za,Repeat Client,Re: Invoice #4130,True,54.3,,True
+EM-1017,2026-05-07 16:07:58,contact830@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1079,2026-05-28 03:21:46,contact561@customerdomain.co.za,Wholesale,Re: Wholesale terms,True,11.1,,False
+EM-1030,2026-05-23 17:47:22,CONTACT391@OUTLOOK.COM,New Inquiry,Can I get a sample first?,True,5.1,,False
+EM-1236,2026-04-04 03:04:18,CONTACT382@OUTLOOK.COM,New Inquiry,Interested in wholesale pricing,True,41.0,,False
+EM-1211,2026-04-21 16:59:32,contact330@yahoo.com,Repeat Client,Following up on quote,True,4.0,4814.47,False
+EM-1179,2026-04-06 15:39:14,contact461@customerdomain.co.za,Repeat Client,Following up on quote,True,12.6,,False
+EM-1115,2026-04-23 14:50:40,contact942@yahoo.com,Wholesale,Wholesale account setup,True,30.2,16559.06,False
+EM-1025,2026-04-05 10:50:24,contact865@yahoo.com,Repeat Client,Re: Reorder for next month,True,,2806.02,False
+EM-1065,2026-04-11 14:55:24,contact112@customerdomain.co.za,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1414,2026-04-27 01:12:22,contact436@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1339,2026-04-07 16:13:50,contact365@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1248,2026-04-15 11:08:39,contact693@customerdomain.co.za,Repeat Client,Following up on quote,True,9.4,,False
+EM-1196,2026-05-08 07:08:02,contact199@gmail.com,Supplier,Invoice from supplier,True,5.8,,False
+EM-1411,2026-05-26 10:52:22,contact113@gmail.com,New Inquiry,Interested in wholesale pricing,True,2.7,,False
+EM-1068,2026-05-14 16:26:41,contact351@gmail.com,Internal,Re: This week's numbers,False,,,False
+EM-1333,2026-04-27 11:42:11,contact434@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1077,2026-04-06 13:55:05,contact603@gmail.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1243,2026-05-07 11:40:23,contact762@gmail.com,Wholesale,Re: Wholesale terms,True,,14704.99,False
+EM-1229,2026-05-14 06:02:59,contact600@gmail.com,New Inquiry,Pricing for bulk order,True,13.4,1382.46,False
+EM-1356,2026-05-19 09:11:41,naledi@homewarescape.co.za,Repeat Client,Re: Reorder for next month,True,34.4,,True
+EM-1058,2026-05-12 16:44:24,contact778@gmail.com,Repeat Client,Re: Reorder for next month,True,14.9,4981.89,False
+EM-1125,2026-05-14 08:14:56,contact896@yahoo.com,Repeat Client,Re: Invoice #2786,True,14.1,,False
+EM-1042,2026-05-29 20:34:08,lerato@craftedgoods.co.za,Repeat Client,Can we adjust delivery date?,True,,,True
+EM-1004,2026-04-29 11:09:17,contact487@gmail.com,New Inquiry,Pricing for bulk order,True,27.5,,False
+EM-1121,2026-05-03 10:07:57,contact754@gmail.com,New Inquiry,Interested in wholesale pricing,True,3.0,1743.24,False
+EM-1194,2026-05-11 11:28:07,contact161@outlook.com,Wholesale,,True,18.3,10873.11,False
+EM-1166,2026-04-03 09:40:54,contact183@yahoo.com,Wholesale,Wholesale account setup,True,28.3,,False
+EM-1228,2026-05-23 14:30:31,contact617@outlook.com,New Inquiry,Pricing for bulk order,True,15.1,1699.07,False
+EM-1272,2026-05-07 15:16:20,contact602@outlook.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1109,2026-04-23 14:12:52,contact150@customerdomain.co.za,Repeat Client,Following up on quote,True,6.5,4472.74,False
+EM-1118,2026-04-16 00:03:52,contact653@customerdomain.co.za,Wholesale,Bulk order — 200 units,True,2.9,,False
+EM-1338,2026-04-20 05:41:00,contact163@outlook.com,New Inquiry,Do you ship to Cape Town?,True,15.3,,False
+EM-1197,2026-05-01 10:40:42,contact933@yahoo.com,Wholesale,Bulk order — 200 units,True,10.4,16245.47,False
+EM-1006,2026-04-26 22:06:12,lerato@craftedgoods.co.za,Repeat Client,Quick question about my last order,True,25.1,3514.08,True
+EM-1302,2026-05-18 02:55:09,contact660@outlook.com,Supplier,Re: Packaging order,True,10.8,,False
+EM-1384,2026-05-14 16:29:46,contact481@customerdomain.co.za,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1185,2026-05-02 09:41:36,contact555@gmail.com,Wholesale,Bulk order — 200 units,True,30.3,9923.15,False
+EM-1255,2026-04-26 22:54:42,contact734@yahoo.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1233,2026-05-08 15:14:31,contact761@customerdomain.co.za,New Inquiry,Product question,True,15.0,,False
+EM-1190,2026-04-22 13:23:01,marcus@retailgroupSA.com,Repeat Client,Following up on quote,True,73.7,4055.68,True
+EM-1268,2026-05-11 09:14:22,contact271@customerdomain.co.za,Wholesale,Re: Wholesale terms,True,27.6,,False
+EM-1210,2026-05-05 13:32:54,contact645@yahoo.com,Supplier,Re: Packaging order,True,12.9,,False
+EM-1373,2026-04-20 14:30:21,contact533@gmail.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1003,2026-04-10 14:21:55,contact204@gmail.com,New Inquiry,Can I get a sample first?,True,8.2,,False
+EM-1193,2026-05-17 15:20:34,contact609@yahoo.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1122,2026-05-02 21:35:57,contact700@outlook.com,New Inquiry,Do you ship to Cape Town?,True,45.0,,False
+EM-1078,2026-05-28 21:04:34,contact671@customerdomain.co.za,Internal,Marketing calendar draft,False,,,False
+EM-1334,2026-05-14 15:33:59,thandi@boutiquehaus.co.za,Repeat Client,Quick question about my last order,True,29.1,5590.16,True
+EM-1329,2026-04-01 03:24:24,contact751@gmail.com,New Inquiry,Product question,True,51.6,,False
+EM-1064,2026-04-04 15:41:52,contact970@gmail.com,Supplier,Re: Packaging order,True,3.3,,False
+EM-1018,2026-05-24 11:43:50,contact446@gmail.com,New Inquiry,Pricing for bulk order,True,,,False
+EM-1292,2026-05-20 09:15:51,contact568@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,55.5,1830.09,False
+EM-1151,2026-05-15 08:56:16,contact460@gmail.com,Wholesale,Re: Wholesale terms,True,5.8,19532.59,False
+EM-1413,2026-04-10 05:21:44,contact420@customerdomain.co.za,Repeat Client,Re: Reorder for next month,True,25.1,2863.36,False
+EM-1043,2026-05-23 11:41:02,contact546@gmail.com,Wholesale,Bulk order — 200 units,True,2.5,10485.68,False
+EM-1180,2026-04-13 14:08:14,contact246@customerdomain.co.za,New Inquiry,Interested in wholesale pricing,True,30.9,,False
+EM-1297,2026-05-10 23:05:19,contact978@gmail.com,New Inquiry,Do you ship to Cape Town?,True,1.6,,False
+EM-1163,2026-04-14 10:29:31,contact265@outlook.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1281,2026-04-24 10:21:30,contact211@outlook.com,Wholesale,Bulk order — 200 units,True,6.2,7519.24,False
+EM-1140,2026-04-30 15:40:09,contact794@customerdomain.co.za,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1342,2026-05-19 16:30:06,contact728@outlook.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1401,02/05/2026 06:48,lerato@craftedgoods.co.za,Repeat Client,Re: Reorder for next month,True,17.7,3500.1,True
+EM-1419,2026-05-21 22:54:51,contact770@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1287,2026-04-14 15:23:21,contact219@outlook.com,Wholesale,Re: Wholesale terms,True,21.2,,False
+EM-1313,2026-04-24 09:45:40,contact606@customerdomain.co.za,Repeat Client,Re: Reorder for next month,True,51.2,,False
+EM-1270,2026-05-03 10:59:30,contact923@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1168,2026-04-28 09:19:31,contact723@customerdomain.co.za,Repeat Client,Re: Reorder for next month,True,,4139.27,False
+EM-1348,2026-04-19 06:36:58,contact681@outlook.com,Internal,Marketing calendar draft,False,,,False
+EM-1045,2026-04-17 13:30:47,contact780@customerdomain.co.za,Internal,Marketing calendar draft,False,,,False
+EM-1306,08/04/2026 11:36,marcus@retailgroupSA.com,Repeat Client,Can we adjust delivery date?,True,48.6,4158.73,True
+EM-1143,2026-04-02 09:40:15,contact982@gmail.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1237,2026-05-28 08:59:24,contact311@gmail.com,New Inquiry,Interested in wholesale pricing,True,2.6,2104.0,False
+EM-1225,2026-04-29 11:29:14,contact820@yahoo.com,New Inquiry,,True,28.2,1266.51,False
+EM-1041,2026-04-26 13:40:31,contact439@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1227,2026-05-14 14:59:53,contact796@gmail.com,Wholesale,Bulk order — 200 units,True,,,False
+EM-1021,2026-05-10 02:10:32,contact761@gmail.com,Repeat Client,Re: Reorder for next month,True,23.5,5499.06,False
+EM-1278,2026-05-07 10:45:42,contact631@outlook.com,New Inquiry,Can I get a sample first?,True,38.2,1559.9,False
+EM-1108,2026-04-03 03:07:22,contact467@yahoo.com,New Inquiry,Product question,True,14.8,1218.02,False
+EM-1177,2026-05-12 10:09:21,contact920@gmail.com,Supplier,Re: Packaging order,True,9.1,,False
+EM-1057,2026-04-17 00:34:55,contact498@yahoo.com,Repeat Client,Can we adjust delivery date?,True,2.0,,False
+EM-1395,2026-05-05 13:52:13,contact443@gmail.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1203,2026-05-03 08:02:27,contact146@gmail.com,New Inquiry,Do you ship to Cape Town?,True,42.3,1908.07,False
+EM-1296,2026-05-23 13:25:18,contact645@yahoo.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1340,2026-04-05 03:29:22,contact928@yahoo.com,Repeat Client,,True,,,False
+EM-1394,2026-04-13 10:07:53,thandi@boutiquehaus.co.za,Repeat Client,Can we adjust delivery date?,True,26.3,,True
+EM-1170,2026-04-09 14:29:41,contact684@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1029,2026-05-23 13:46:44,contact736@gmail.com,Wholesale,Wholesale account setup,True,7.2,24140.27,False
+EM-1162,2026-04-28 08:34:32,contact794@customerdomain.co.za,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1149,2026-05-27 14:15:30,contact605@customerdomain.co.za,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1410,2026-04-16 16:41:51,contact466@customerdomain.co.za,Wholesale,Re: Wholesale terms,True,9.6,,False
+EM-1199,2026-05-23 09:34:48,contact769@customerdomain.co.za,Repeat Client,Following up on quote,True,30.7,,False
+EM-1343,2026-05-23 18:48:42,marcus@retailgroupSA.com,Repeat Client,Re: Invoice #5082,True,85.6,,True
+EM-1094,2026-05-20 08:06:52,contact908@customerdomain.co.za,Internal,Re: This week's numbers,False,,,False
+EM-1254,2026-04-11 09:21:58,contact117@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1391,2026-04-14 14:03:33,contact977@customerdomain.co.za,New Inquiry,Product question,True,4.3,,False
+EM-1221,2026-05-26 11:01:34,contact114@yahoo.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1085,2026-04-27 10:00:22,contact790@gmail.com,Internal,Marketing calendar draft,False,,,False
+EM-1132,2026-05-10 15:15:12,contact675@yahoo.com,Repeat Client,Re: Reorder for next month,True,7.7,,False
+EM-1187,2026-05-24 09:25:49,contact686@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1238,2026-05-19 22:09:44,contact894@gmail.com,Repeat Client,Quick question about my last order,True,7.1,,False
+EM-1089,2026-04-06 14:18:16,contact655@customerdomain.co.za,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1011,2026-05-28 15:44:01,contact742@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1034,2026-05-12 09:34:57,contact859@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,,,False
+EM-1217,2026-04-04 14:54:40,contact687@outlook.com,New Inquiry,Pricing for bulk order,True,4.4,,False
+EM-1072,2026-05-24 16:29:53,contact584@yahoo.com,Repeat Client,Can we adjust delivery date?,True,16.4,2666.76,False
+EM-1385,2026-04-28 08:15:35,contact267@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1250,2026-04-14 14:07:37,contact272@yahoo.com,New Inquiry,Do you ship to Cape Town?,True,7.6,,False
+EM-1376,2026-05-04 09:16:23,contact203@yahoo.com,New Inquiry,Pricing for bulk order,True,2.5,,False
+EM-1404,2026-04-22 18:42:23,contact513@gmail.com,Wholesale,Wholesale account setup,True,6.7,,False
+EM-1139,2026-05-29 13:35:22,contact777@customerdomain.co.za,New Inquiry,Can I get a sample first?,True,37.9,1480.55,False
+EM-1415,2026-05-09 20:39:02,contact287@gmail.com,New Inquiry,Can I get a sample first?,True,8.2,2168.22,False
+EM-1399,2026-04-06 13:10:53,contact440@outlook.com,New Inquiry,Product question,True,16.3,,False
+EM-1111,2026-04-29 15:39:25,contact849@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1349,2026-05-18 08:47:58,CONTACT655@YAHOO.COM,New Inquiry,Do you ship to Cape Town?,True,6.0,2923.91,False
+EM-1012,2026-05-23 03:13:53,contact357@gmail.com,New Inquiry,Interested in wholesale pricing,True,13.9,1912.79,False
+EM-1220,2026-04-16 18:38:20,contact928@gmail.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1087,2026-05-09 21:07:16,contact810@customerdomain.co.za,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1198,2026-05-20 11:46:15,contact123@gmail.com,Wholesale,Re: Wholesale terms,True,14.9,11103.73,False
+EM-1213,2026-04-05 09:01:19,contact453@outlook.com,New Inquiry,Product question,True,4.7,2072.19,False
+EM-1374,2026-04-09 15:47:19,contact364@yahoo.com,New Inquiry,Interested in wholesale pricing,True,32.6,,False
+EM-1234,2026-04-18 07:52:25,contact769@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1358,2026-04-05 15:11:30,contact905@gmail.com,New Inquiry,Interested in wholesale pricing,True,10.1,,False
+EM-1291,2026-04-29 11:37:07,contact678@gmail.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1330,2026-04-06 19:33:56,contact343@customerdomain.co.za,New Inquiry,Can I get a sample first?,True,2.0,2127.25,False
+EM-1096,2026-04-19 07:35:30,contact486@customerdomain.co.za,New Inquiry,Product question,True,29.3,1473.89,False
+EM-1298,2026-05-02 06:32:23,contact355@outlook.com,Internal,Marketing calendar draft,False,,,False
+EM-1063,2026-04-08 11:05:04,contact484@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1222,2026-04-09 09:06:49,contact946@customerdomain.co.za,Repeat Client,Re: Invoice #6372,True,28.2,3418.34,False
+EM-1095,2026-05-14 14:31:51,contact701@customerdomain.co.za,Internal,Team sync notes,False,,,False
+EM-1013,2026-04-18 09:17:20,contact103@yahoo.com,Wholesale,Bulk order — 200 units,True,0.9,14658.48,False
+EM-1017,2026-05-07 16:07:58,contact830@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1303,2026-04-13 01:29:36,contact741@customerdomain.co.za,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1246,2026-04-26 16:28:57,contact577@yahoo.com,Supplier,Invoice from supplier,True,24.0,,False
+EM-1328,01/04/2026 14:51,contact850@outlook.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1207,2026-04-24 09:21:32,contact274@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1090,2026-04-26 13:17:10,contact552@gmail.com,New Inquiry,Do you ship to Cape Town?,True,2.1,,False
+EM-1321,2026-04-07 09:49:57,contact539@yahoo.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1039,2026-04-30 15:08:46,contact936@customerdomain.co.za,New Inquiry,Product question,True,10.9,1601.37,False
+EM-1086,2026-04-09 15:36:36,contact285@customerdomain.co.za,Repeat Client,Can we adjust delivery date?,True,11.3,,False
+EM-1181,2026-05-14 02:27:12,contact560@yahoo.com,New Inquiry,Product question,True,32.1,822.53,False
+EM-1286,2026-05-28 10:11:31,contact822@yahoo.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1145,2026-05-13 09:36:43,contact951@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1158,2026-04-14 13:33:01,contact597@outlook.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1345,2026-05-05 16:52:44,contact928@customerdomain.co.za,Wholesale,Bulk order — 200 units,True,3.1,,False
+EM-1307,2026-04-13 11:59:25,contact223@customerdomain.co.za,Wholesale,Bulk order — 200 units,True,8.1,,False
+EM-1357,2026-04-02 11:33:13,contact190@yahoo.com,Internal,Re: This week's numbers,False,,,False
+EM-1388,2026-05-07 13:15:04,contact826@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1200,2026-04-05 11:12:21,contact474@gmail.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1071,2026-04-10 15:49:48,contact602@customerdomain.co.za,Internal,Team sync notes,False,,,False
+EM-1406,2026-04-12 15:48:35,contact210@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1355,2026-04-04 14:27:26,contact818@customerdomain.co.za,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1304,2026-04-13 19:22:47,contact538@outlook.com,Wholesale,Bulk order — 200 units,True,4.0,,False
+EM-1332,2026-04-13 13:34:20,contact176@gmail.com,New Inquiry,Can I get a sample first?,True,49.5,,False
+EM-1397,2026-05-08 15:21:13,marcus@retailgroupSA.com,Repeat Client,Re: Invoice #2963,True,,,True
+EM-1327,2026-05-06 16:08:23,contact737@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1133,2026-05-20 16:21:24,contact460@gmail.com,Internal,Marketing calendar draft,False,,,False
+EM-1060,2026-04-04 00:18:18,thandi@boutiquehaus.co.za,Repeat Client,Re: Reorder for next month,True,53.2,2649.11,True
+EM-1317,2026-04-20 17:29:04,contact417@gmail.com,Internal,Marketing calendar draft,False,,,False
+EM-1409,2026-04-20 09:26:59,contact609@outlook.com,Internal,Marketing calendar draft,False,,,False
+EM-1100,2026-05-09 14:12:11,contact371@yahoo.com,Internal,Marketing calendar draft,False,,,False
+EM-1019,2026-05-20 16:04:14,contact132@yahoo.com,New Inquiry,Interested in wholesale pricing,True,1.9,1975.01,False
+EM-1325,2026-04-12 08:13:27,thandi@boutiquehaus.co.za,Repeat Client,Re: Invoice #7108,True,13.1,,True
+EM-1396,2026-04-29 09:11:19,contact480@yahoo.com,New Inquiry,Pricing for bulk order,True,5.8,,False
+EM-1264,2026-05-01 09:54:49,contact749@outlook.com,New Inquiry,Can I get a sample first?,True,,1579.64,False
+EM-1276,2026-04-25 14:25:12,contact649@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1008,2026-05-09 11:46:54,thandi@boutiquehaus.co.za,Repeat Client,Following up on quote,True,18.1,,True
+EM-1283,2026-04-28 00:35:25,contact104@outlook.com,Supplier,Stock delivery confirmation,True,5.3,,False
+EM-1092,2026-04-29 13:05:12,contact220@outlook.com,Repeat Client,Can we adjust delivery date?,True,14.8,2759.86,False
+EM-1252,2026-04-15 16:55:28,contact336@gmail.com,Supplier,Re: Packaging order,True,26.3,,False
+EM-1032,2026-04-26 13:07:37,contact451@outlook.com,Wholesale,Bulk order — 200 units,True,11.3,,False
+EM-1135,2026-04-26 13:11:54,contact728@gmail.com,Internal,Marketing calendar draft,False,,,False
+EM-1022,2026-04-28 09:03:26,contact243@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1062,2026-04-11 13:53:18,contact217@outlook.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1412,2026-04-29 08:46:54,contact362@outlook.com,New Inquiry,Can I get a sample first?,True,,1405.3,False
+EM-1215,10/04/2026 16:28,contact331@outlook.com,Repeat Client,Re: Reorder for next month,True,,,False
+EM-1386,2026-04-21 15:43:05,contact319@outlook.com,New Inquiry,Do you ship to Cape Town?,True,32.8,,False
+EM-1400,2026-05-30 15:50:29,contact904@gmail.com,Wholesale,Wholesale account setup,True,21.4,,False
+EM-1257,2026-05-19 12:45:16,contact109@outlook.com,Internal,Team sync notes,False,,,False
+EM-1052,2026-05-14 07:03:14,contact727@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,3.8,2557.51,False
+EM-1351,2026-04-15 10:11:38,contact431@gmail.com,Internal,Team sync notes,False,,,False
+EM-1173,2026-05-17 10:03:30,contact933@outlook.com,Repeat Client,Can we adjust delivery date?,True,,,False
+EM-1035,2026-04-13 14:58:10,contact696@outlook.com,Repeat Client,Can we adjust delivery date?,True,19.2,,False
+EM-1178,2026-05-14 15:03:32,contact776@yahoo.com,Supplier,Invoice from supplier,True,54.6,,False
+EM-1167,2026-05-16 08:06:20,contact393@customerdomain.co.za,New Inquiry,Do you ship to Cape Town?,True,12.0,1431.53,False
+EM-1226,2026-05-24 07:48:32,contact720@yahoo.com,Wholesale,Re: Wholesale terms,True,4.8,,False
+EM-1120,2026-05-09 09:43:57,contact760@yahoo.com,New Inquiry,Interested in wholesale pricing,True,26.6,,False
+EM-1275,2026-05-27 15:43:36,naledi@homewarescape.co.za,Repeat Client,Can we adjust delivery date?,True,14.7,,True
+EM-1044,2026-05-20 15:40:51,contact421@gmail.com,New Inquiry,Product question,True,12.0,,False
+EM-1300,2026-05-18 08:13:33,contact384@yahoo.com,Repeat Client,Can we adjust delivery date?,True,2.2,,False
+EM-1324,2026-05-11 11:12:04,contact978@gmail.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1076,2026-04-05 16:42:59,contact551@yahoo.com,Internal,Team sync notes,False,,,False
+EM-1208,2026-05-19 17:19:27,contact522@outlook.com,Repeat Client,Can we adjust delivery date?,True,13.8,,False
+EM-1212,2026-05-26 15:17:52,contact380@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1267,2026-05-21 15:15:41,contact672@outlook.com,Wholesale,Bulk order — 200 units,True,9.9,11138.96,False
+EM-1311,2026-04-25 09:23:02,contact539@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1216,2026-05-17 13:32:08,contact261@customerdomain.co.za,New Inquiry,Can I get a sample first?,True,12.7,,False
+EM-1370,2026-05-22 16:50:20,naledi@homewarescape.co.za,Repeat Client,Can we adjust delivery date?,True,41.1,4461.69,True
+EM-1009,2026-05-15 10:12:08,contact611@customerdomain.co.za,Internal,Marketing calendar draft,False,,,False
+EM-1344,2026-04-27 14:09:38,contact679@yahoo.com,Repeat Client,Can we adjust delivery date?,True,45.8,1880.5,False
+EM-1361,2026-05-04 15:28:15,contact367@gmail.com,Internal,Team sync notes,False,,,False
+EM-1285,2026-04-12 16:10:48,contact497@customerdomain.co.za,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1295,2026-05-12 10:42:05,contact930@yahoo.com,New Inquiry,Pricing for bulk order,True,4.6,,False
+EM-1104,2026-05-11 10:09:00,contact249@outlook.com,New Inquiry,Pricing for bulk order,True,14.1,1537.9,False
+EM-1312,2026-04-30 11:53:38,contact838@yahoo.com,New Inquiry,Interested in wholesale pricing,True,9.7,1200.29,False
+EM-1369,2026-05-04 09:05:31,contact254@gmail.com,New Inquiry,Interested in wholesale pricing,True,13.3,,False
+EM-1378,2026-05-07 13:50:59,contact863@customerdomain.co.za,Internal,Re: This week's numbers,False,,,False
+EM-1091,2026-04-16 08:02:52,contact723@outlook.com,Wholesale,Bulk order — 200 units,True,16.4,13387.14,False
+EM-1182,2026-04-19 15:31:24,contact355@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1315,2026-05-28 13:39:22,contact888@gmail.com,Internal,Team sync notes,False,,,False
+EM-1389,2026-04-10 14:24:16,contact409@customerdomain.co.za,New Inquiry,Pricing for bulk order,True,46.1,,False
+EM-1172,2026-05-27 11:55:58,contact453@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1232,2026-04-18 11:23:12,contact132@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1402,2026-04-13 13:25:49,contact331@yahoo.com,New Inquiry,Product question,True,41.7,,False
+EM-1036,2026-05-05 08:07:51,marcus@retailgroupSA.com,Repeat Client,Re: Reorder for next month,True,56.7,4614.23,True
+EM-1156,2026-05-04 15:08:29,contact441@gmail.com,Repeat Client,Re: Invoice #3317,True,20.1,,False
+EM-1002,2026-04-16 14:01:59,contact559@yahoo.com,Supplier,Stock delivery confirmation,True,7.7,,False
+EM-1242,2026-05-25 15:27:15,contact925@customerdomain.co.za,Repeat Client,Re: Reorder for next month,True,26.3,4325.16,False
+EM-1308,2026-04-13 10:15:11,contact406@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1289,2026-04-19 22:40:56,contact109@customerdomain.co.za,Internal,Team sync notes,False,,,False
+EM-1048,2026-04-24 18:31:28,contact250@gmail.com,Repeat Client,Re: Reorder for next month,True,13.7,,False
+EM-1141,2026-04-14 07:46:48,contact309@yahoo.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1223,26/04/2026 22:08,marcus@retailgroupSA.com,Repeat Client,Can we adjust delivery date?,True,19.0,,True
+EM-1352,2026-05-27 13:31:04,contact174@yahoo.com,Repeat Client,Can we adjust delivery date?,True,10.4,,False
+EM-1183,2026-04-21 19:59:07,contact893@yahoo.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1331,2026-05-15 12:17:04,contact965@customerdomain.co.za,New Inquiry,Product question,True,,675.76,False
+EM-1377,2026-05-30 15:16:10,dean@urbanstylestore.com,Repeat Client,Quick question about my last order,True,,,True
+EM-1160,2026-05-13 14:51:10,marcus@retailgroupSA.com,Repeat Client,Re: Invoice #3712,True,35.0,5654.49,True
+EM-1336,2026-04-15 11:37:10,contact141@outlook.com,New Inquiry,Product question,True,64.6,2163.02,False
+EM-1219,2026-05-03 16:42:16,contact109@yahoo.com,Repeat Client,Re: Invoice #2758,True,21.8,5717.84,False
+EM-1099,2026-05-15 10:43:10,contact550@gmail.com,Wholesale,Bulk order — 200 units,True,42.1,,False
+EM-1235,2026-04-29 15:14:10,contact328@gmail.com,New Inquiry,Interested in wholesale pricing,True,5.5,,False
+EM-1117,2026-04-14 14:07:12,contact199@outlook.com,Internal,Marketing calendar draft,False,,,False
+EM-1341,2026-05-12 11:11:57,contact608@gmail.com,Wholesale,Re: Wholesale terms,True,20.0,5870.7,False
+EM-1001,2026-04-23 08:08:21,contact130@gmail.com,Repeat Client,Quick question about my last order,True,18.6,,False
+EM-1113,2026-04-12 09:21:53,contact925@yahoo.com,New Inquiry,Product question,True,6.2,,False
+EM-1392,2026-05-04 07:38:13,thandi@boutiquehaus.co.za,Repeat Client,Re: Invoice #4111,True,29.2,4495.11,True
+EM-1174,2026-05-01 15:23:29,contact144@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1253,2026-04-02 15:39:27,contact731@customerdomain.co.za,New Inquiry,Can I get a sample first?,True,,2111.62,False
+EM-1381,2026-05-01 04:58:09,contact157@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1184,2026-04-14 04:16:12,contact602@outlook.com,Internal,Team sync notes,False,,,False
+EM-1165,2026-04-03 15:08:45,contact327@customerdomain.co.za,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1372,2026-04-17 05:31:19,contact875@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1274,2026-05-19 13:27:38,contact398@gmail.com,Repeat Client,Can we adjust delivery date?,True,4.1,,False
+EM-1192,2026-04-08 13:15:46,contact445@gmail.com,Repeat Client,Re: Reorder for next month,True,17.6,,False
+EM-1000,2026-04-27 10:51:53,contact754@gmail.com,New Inquiry,Interested in wholesale pricing,True,4.0,,False
+EM-1054,2026-04-14 15:26:05,naledi@homewarescape.co.za,Repeat Client,Re: Reorder for next month,True,19.9,,True
+EM-1375,2026-05-11 09:43:14,contact112@customerdomain.co.za,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1028,2026-04-13 13:58:06,CONTACT344@YAHOO.COM,New Inquiry,Can I get a sample first?,True,19.2,,False
+EM-1206,2026-05-17 11:52:31,contact915@gmail.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1383,2026-04-27 16:24:49,lerato@craftedgoods.co.za,Repeat Client,Quick question about my last order,True,32.0,,True
+EM-1049,2026-05-08 11:44:04,contact689@outlook.com,Wholesale,Bulk order — 200 units,True,11.7,,False
+EM-1350,2026-05-04 02:01:34,contact728@outlook.com,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1020,2026-04-19 15:41:14,contact903@customerdomain.co.za,Repeat Client,Can we adjust delivery date?,True,9.6,3347.08,False
+EM-1293,2026-05-13 15:27:31,contact874@gmail.com,Supplier,Re: Packaging order,True,,,False
+EM-1176,2026-05-03 22:00:45,contact861@customerdomain.co.za,Repeat Client,Can we adjust delivery date?,True,21.1,4268.48,False
+EM-1335,2026-04-09 13:41:45,contact574@yahoo.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1379,2026-04-14 16:08:27,contact978@gmail.com,New Inquiry,Do you ship to Cape Town?,True,21.6,1699.09,False
+EM-1033,2026-05-03 09:14:35,contact383@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1171,16/05/2026 15:29,contact619@gmail.com,New Inquiry,Can I get a sample first?,True,25.0,1583.34,False
+EM-1007,2026-05-07 11:11:42,contact350@outlook.com,Supplier,Invoice from supplier,True,15.5,,False
+EM-1318,2026-05-13 11:24:58,contact881@gmail.com,Repeat Client,Following up on quote,True,6.5,3539.1,False
+EM-1004,2026-04-29 11:09:17,contact487@gmail.com,New Inquiry,Pricing for bulk order,True,27.5,,False
+EM-1106,2026-05-13 21:18:17,contact394@outlook.com,New Inquiry,Interested in wholesale pricing,True,9.3,1843.31,False
+EM-1097,2026-05-08 11:37:43,contact425@customerdomain.co.za,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1110,2026-04-10 10:24:30,contact885@outlook.com,Wholesale,Bulk order — 200 units,True,64.2,14282.11,False
+EM-1360,2026-04-08 03:45:19,contact330@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1069,2026-04-18 14:43:03,dean@urbanstylestore.com,Repeat Client,Following up on quote,True,8.6,4485.12,True
+EM-1346,2026-05-26 21:27:35,thandi@boutiquehaus.co.za,Repeat Client,Quick question about my last order,True,22.6,4450.18,True
+EM-1129,2026-05-14 20:11:57,contact664@outlook.com,Newsletter/Noise,Unsubscribe confirmation,False,,,False
+EM-1316,2026-05-12 03:00:06,contact507@yahoo.com,Repeat Client,Re: Invoice #7806,True,,3312.37,False
+EM-1258,2026-04-05 16:09:10,contact978@gmail.com,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1322,2026-04-17 13:51:42,contact156@customerdomain.co.za,Newsletter/Noise,Special offer just for you!,False,,,False
+EM-1150,2026-05-16 13:39:55,contact254@customerdomain.co.za,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1337,2026-05-14 11:42:18,contact278@gmail.com,Repeat Client,Can we adjust delivery date?,True,,2576.56,False
+EM-1026,2026-04-12 15:21:21,contact169@outlook.com,Internal,Re: This week's numbers,False,,,False
+EM-1398,2026-05-01 17:13:36,contact519@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1093,2026-05-29 10:39:03,contact248@customerdomain.co.za,Newsletter/Noise,New feature: Shopify Flow,False,,,False
+EM-1148,2026-04-20 10:40:35,marcus@retailgroupSA.com,Repeat Client,Following up on quote,True,54.5,,True
+EM-1119,2026-04-22 11:16:30,contact386@gmail.com,New Inquiry,Product question,True,54.1,2039.66,False
+EM-1405,2026-04-25 20:01:55,contact475@gmail.com,Supplier,Invoice from supplier,True,7.5,,False
+EM-1138,2026-04-16 08:31:38,contact681@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1169,02/04/2026 11:17,dean@urbanstylestore.com,Repeat Client,Re: Invoice #9782,True,70.3,5171.29,True
+EM-1363,2026-04-10 11:56:52,contact544@outlook.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1202,2026-05-25 03:50:32,lerato@craftedgoods.co.za,Repeat Client,Following up on quote,True,48.9,2019.1,True
+EM-1147,2026-05-05 02:07:18,contact643@outlook.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1277,2026-05-12 09:02:02,contact676@customerdomain.co.za,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1256,2026-04-08 08:51:03,contact349@outlook.com,Repeat Client,Following up on quote,True,,3944.16,False
+EM-1131,2026-05-12 14:20:42,contact951@gmail.com,Newsletter/Noise,Your weekly Shopify digest,False,,,False
+EM-1249,2026-05-18 10:34:10,contact801@yahoo.com,Newsletter/Noise,Webinar invite: Growing your store,False,,,False
+EM-1152,2026-05-27 08:15:55,contact192@customerdomain.co.za,New Inquiry,Can I get a sample first?,True,35.0,,False
+EM-1362,2026-05-30 13:53:45,contact195@yahoo.com,New Inquiry,Pricing for bulk order,True,1.3,2417.83,False
